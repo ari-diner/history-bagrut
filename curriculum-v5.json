@@ -1,0 +1,557 @@
+{
+  "chapters": [
+    [
+      1,
+      "נאציזם ושואה",
+      [
+        [
+          "האידיאולוגיה הנאצית",
+          91,
+          [
+            [
+              "תורת הגזע ואנטישמיות",
+              95
+            ],
+            [
+              "מרחב המחיה",
+              98
+            ],
+            [
+              "עקרון המנהיג",
+              100
+            ]
+          ]
+        ],
+        [
+          "נאציפיקציה",
+          111,
+          [
+            [
+              "חקיקה",
+              116
+            ],
+            [
+              "תעמולה",
+              123
+            ],
+            [
+              "טרור",
+              133
+            ]
+          ]
+        ],
+        [
+          "מדיניות הנאצים כלפי היהודים",
+          154,
+          [
+            [
+              "צעדים ראשונים (1933–1934)",
+              157
+            ],
+            [
+              "חוקי נירנברג",
+              160
+            ],
+            [
+              "הקצנת המדיניות",
+              163
+            ],
+            [
+              "גירוש זבונשין וליל הבדולח",
+              165
+            ]
+          ]
+        ],
+        [
+          "מלחמת העולם השנייה והסדר החדש",
+          178,
+          [
+            [
+              "הסדר החדש",
+              186
+            ]
+          ]
+        ],
+        [
+          "מדיניות הנאצים בפולין והקמת הגטאות",
+          189,
+          [
+            [
+              "הקמת הגטאות",
+              192
+            ],
+            [
+              "החיים בגטאות",
+              193
+            ],
+            [
+              "היודנראט",
+              197
+            ],
+            [
+              "דרכי ההתמודדות בגטאות",
+              200
+            ]
+          ]
+        ],
+        [
+          "הקשר בין תחילת ההרג ההמוני למלחמה בברית המועצות",
+          210,
+          []
+        ],
+        [
+          "שלבי הפתרון הסופי",
+          222,
+          []
+        ],
+        [
+          "דילמות היודנראט",
+          233,
+          []
+        ],
+        [
+          "לוחמים יהודים בצבאות בעלות הברית",
+          258,
+          []
+        ]
+      ]
+    ],
+    [
+      3,
+      "בונים מדינה",
+      [
+        [
+          "המאבק בבריטים",
+          56,
+          [
+            [
+              "המרי העברי",
+              58
+            ],
+            [
+              "מאבק הפורשים",
+              62
+            ],
+            [
+              "מאבק היישוב המאורגן",
+              64
+            ]
+          ]
+        ],
+        [
+          "העברת השאלה",
+          75,
+          [
+            [
+              "המלצות אונסקו״פ",
+              76
+            ],
+            [
+              "ההצבעה באו״ם",
+              78
+            ],
+            [
+              "הפעילות הדיפלומטית",
+              81
+            ],
+            [
+              "התגובות להחלטה",
+              82
+            ]
+          ]
+        ],
+        [
+          "מלחמת העצמאות",
+          88,
+          [
+            [
+              "שלב א׳",
+              91
+            ],
+            [
+              "התקופה הראשונה",
+              97
+            ],
+            [
+              "התקופה השנייה",
+              100
+            ],
+            [
+              "הכרזת המדינה",
+              110
+            ],
+            [
+              "הקמת צה״ל ופירוק המחתרות",
+              116
+            ],
+            [
+              "שלב ב׳",
+              124
+            ],
+            [
+              "מבצעים אחרונים",
+              137
+            ],
+            [
+              "הצלחות צבאיות",
+              139
+            ],
+            [
+              "שביתת הנשק",
+              144
+            ],
+            [
+              "בעיית הפליטים",
+              148
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      4,
+      "סוגיות נבחרות בתולדות מדינת ישראל",
+      [
+        [
+          "תהליך הדה־קולוניזציה",
+          158,
+          []
+        ],
+        [
+          "גורל יהודי ארצות האסלאם",
+          190,
+          []
+        ],
+        [
+          "מלחמת יום הכיפורים",
+          242,
+          []
+        ],
+        [
+          "עלייה וקליטה בשנות החמישים והשישים",
+          274,
+          []
+        ]
+      ]
+    ]
+  ],
+  "units": {
+    "nazi_ideology": {
+      "ch": 1,
+      "n": 1,
+      "title": "האידיאולוגיה הנאצית",
+      "page": 91,
+      "sub": [
+        [
+          "תורת הגזע ואנטישמיות",
+          95
+        ],
+        [
+          "מרחב המחיה",
+          98
+        ],
+        [
+          "עקרון המנהיג",
+          100
+        ]
+      ],
+      "guide": "https://docs.google.com/document/d/1s-6ujTyVSfpnRkUrV7B9_UDONmOq6xYgb-TErEqmttU/edit",
+      "key": "history-nazi-ideology-path-v1"
+    },
+    "nazification": {
+      "ch": 1,
+      "n": 2,
+      "title": "נאציפיקציה",
+      "page": 111,
+      "sub": [
+        [
+          "חקיקה",
+          116
+        ],
+        [
+          "תעמולה",
+          123
+        ],
+        [
+          "טרור",
+          133
+        ]
+      ],
+      "guide": "https://docs.google.com/document/d/1lN0KDdfJBeh5N6wRN0jp61dOWZWjQaeiGE_bhj3KAz0/edit",
+      "key": "history-nazification-path-v1"
+    },
+    "jewish_policy": {
+      "ch": 1,
+      "n": 3,
+      "title": "מדיניות הנאצים כלפי היהודים",
+      "page": 154,
+      "sub": [
+        [
+          "צעדים ראשונים (1933–1934)",
+          157
+        ],
+        [
+          "חוקי נירנברג",
+          160
+        ],
+        [
+          "הקצנת המדיניות",
+          163
+        ],
+        [
+          "גירוש זבונשין וליל הבדולח",
+          165
+        ]
+      ],
+      "guide": "https://docs.google.com/document/d/1-9y2Yq4DFop4Md0-l7382xJpWhg0WYC68QQxZNUl4gA/edit",
+      "key": "history-jewish-policy-path-v1"
+    },
+    "war_new_order": {
+      "ch": 1,
+      "n": 4,
+      "title": "מלחמת העולם השנייה והסדר החדש",
+      "page": 178,
+      "sub": [
+        [
+          "הסדר החדש",
+          186
+        ]
+      ],
+      "guide": "https://docs.google.com/document/d/1yGneBcUN0cj2Z104JdYaKCn51Clmo6L27hbkHAmo8zE/edit",
+      "key": "history-war-new-order-path-v1"
+    },
+    "ghetto": {
+      "ch": 1,
+      "n": 5,
+      "title": "מדיניות הנאצים בפולין והקמת הגטאות",
+      "page": 189,
+      "sub": [
+        [
+          "הקמת הגטאות",
+          192
+        ],
+        [
+          "החיים בגטאות",
+          193
+        ],
+        [
+          "היודנראט",
+          197
+        ],
+        [
+          "דרכי ההתמודדות בגטאות",
+          200
+        ]
+      ],
+      "guide": "https://docs.google.com/document/d/1iQDInWfxz_MFmCNgZO1NnkcDP_g07OZrgWDvGQ1HYIk/edit",
+      "key": "history-ghetto-path-v1"
+    },
+    "barbarossa": {
+      "ch": 1,
+      "n": 6,
+      "title": "הקשר בין תחילת ההרג ההמוני למלחמה בברית המועצות",
+      "page": 210,
+      "sub": [],
+      "guide": "https://docs.google.com/document/d/1uYTrriz9aXNRhvLpOa5q4H3H1RQx9gvE0PyjehpX1j8/edit",
+      "key": "history-barbarossa-path-v1"
+    },
+    "final_solution": {
+      "ch": 1,
+      "n": 7,
+      "title": "שלבי הפתרון הסופי",
+      "page": 222,
+      "sub": [],
+      "guide": "https://docs.google.com/document/d/1qP2lZZ6A-bED6H4MU3sXe2NgptrBpKVLrLwe5tafyt8/edit",
+      "key": "history-final_solution-path-v1"
+    },
+    "judenrat": {
+      "ch": 1,
+      "n": 8,
+      "title": "דילמות היודנראט",
+      "page": 233,
+      "sub": [],
+      "guide": null,
+      "key": "history-judenrat-path-v1"
+    },
+    "jewish_soldiers": {
+      "ch": 1,
+      "n": 9,
+      "title": "לוחמים יהודים בצבאות בעלות הברית",
+      "page": 258,
+      "sub": [],
+      "guide": "https://drive.google.com/file/d/1fmUaYb35D8Q0rau8qnALsL0kUHMVfEv1/view",
+      "key": "history-jewish_soldiers-path-v1"
+    },
+    "chapter3_british_resistance": {
+      "ch": 3,
+      "n": 1,
+      "title": "המאבק הצבאי בבריטים",
+      "page": 56,
+      "sub": [
+        [
+          "המרי העברי",
+          58
+        ],
+        [
+          "מאבק הפורשים",
+          62
+        ],
+        [
+          "מאבק היישוב המאורגן",
+          64
+        ]
+      ],
+      "related": false,
+      "guide": "https://drive.google.com/file/d/1lcEdvIea7SzcPR7QRJeE9LR3QMrzlu6l/view",
+      "key": "history-chapter3_british_resistance-path-v1"
+    },
+    "chapter3_immigration": {
+      "ch": 3,
+      "n": 2,
+      "title": "המאבק בתחום ההעפלה",
+      "page": 64,
+      "sub": [],
+      "related": true,
+      "guide": "https://drive.google.com/file/d/1RhcLy5dEzD-Apb0Ttb7u1rGnLmYYgF_K/view",
+      "key": "history-chapter3_immigration-path-v1"
+    },
+    "chapter3_settlement": {
+      "ch": 3,
+      "n": 3,
+      "title": "המאבק בתחום ההתיישבות",
+      "page": 64,
+      "sub": [],
+      "related": true,
+      "guide": "https://drive.google.com/file/d/1DNzTpkZSPnnEeO8E2Ma60YLNlN5vAaFz/view",
+      "key": "history-chapter3_settlement-path-v1"
+    },
+    "chapter3_un_partition": {
+      "ch": 3,
+      "n": 4,
+      "title": "העברת שאלת ארץ ישראל לאו״ם",
+      "page": 75,
+      "sub": [
+        [
+          "המלצות אונסקו״פ",
+          76
+        ],
+        [
+          "ההצבעה באו״ם",
+          78
+        ],
+        [
+          "הפעילות הדיפלומטית",
+          81
+        ],
+        [
+          "התגובות להחלטה",
+          82
+        ]
+      ],
+      "related": false,
+      "guide": "https://drive.google.com/file/d/1ah-78D7Cq7SlChvh8zwumIqFIDnQjSPr/view",
+      "key": "history-chapter3_un_partition-path-v1"
+    },
+    "chapter3_independence_war": {
+      "ch": 3,
+      "n": 5,
+      "title": "מלחמת העצמאות",
+      "page": 88,
+      "sub": [
+        [
+          "שלב א׳",
+          91
+        ],
+        [
+          "התקופה הראשונה",
+          97
+        ],
+        [
+          "התקופה השנייה",
+          100
+        ],
+        [
+          "שלב ב׳",
+          124
+        ],
+        [
+          "מבצעים אחרונים",
+          137
+        ],
+        [
+          "הצלחות צבאיות",
+          139
+        ],
+        [
+          "שביתת הנשק",
+          144
+        ]
+      ],
+      "related": false,
+      "guide": "https://drive.google.com/file/d/11UZ_QQVzyJPz1uucIjZrIVZ2570XWih8/view",
+      "key": "history-chapter3_independence_war-path-v1"
+    },
+    "chapter3_declaration": {
+      "ch": 3,
+      "n": 6,
+      "title": "הוויכוח על הכרזת המדינה",
+      "page": 110,
+      "sub": [],
+      "related": false,
+      "guide": "https://drive.google.com/file/d/1nfx_F-cGrHxCMeDXFsIpvseAt4bmyqiF/view",
+      "key": "history-chapter3_declaration-path-v1"
+    },
+    "chapter3_idf_formation": {
+      "ch": 3,
+      "n": 7,
+      "title": "הקמת צה״ל ופירוק המחתרות",
+      "page": 116,
+      "sub": [],
+      "related": false,
+      "guide": "https://drive.google.com/file/d/1x65fUwNBqdcFjmPUX9gXgwhfNbmRG4Hl/view",
+      "key": "history-chapter3_idf_formation-path-v1"
+    },
+    "chapter3_armistice_refugees": {
+      "ch": 3,
+      "n": 8,
+      "title": "היווצרות בעיית הפליטים הפלסטינים",
+      "page": 148,
+      "sub": [],
+      "related": false,
+      "guide": "https://drive.google.com/file/d/1f8Lg9HvRWwapTR2OwKPpLmmTZj-MZKVC/view",
+      "key": "history-chapter3_armistice_refugees-path-v1"
+    },
+    "chapter4_topic1": {
+      "ch": 4,
+      "n": 1,
+      "title": "תהליך הדה־קולוניזציה",
+      "page": 158,
+      "sub": [],
+      "pending": true
+    },
+    "chapter4_topic2": {
+      "ch": 4,
+      "n": 2,
+      "title": "גורל יהודי ארצות האסלאם",
+      "page": 190,
+      "sub": [],
+      "pending": true
+    },
+    "chapter4_topic3": {
+      "ch": 4,
+      "n": 3,
+      "title": "מלחמת יום הכיפורים",
+      "page": 242,
+      "sub": [],
+      "pending": true
+    },
+    "chapter4_topic4": {
+      "ch": 4,
+      "n": 4,
+      "title": "עלייה וקליטה בשנות החמישים והשישים",
+      "page": 274,
+      "sub": [],
+      "pending": true
+    }
+  }
+}
