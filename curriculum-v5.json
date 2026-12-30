@@ -536,7 +536,8 @@
       "title": "גורל יהודי ארצות האסלאם",
       "page": 190,
       "sub": [],
-      "pending": true
+      "guide": "https://drive.google.com/file/d/1-53kfvx2abQuzVYPDcUHdFXWrKsqmLDz/view",
+      "key": "history-chapter4_topic2-path-v1"
     },
     "chapter4_topic3": {
       "ch": 4,
@@ -544,7 +545,8 @@
       "title": "מלחמת יום הכיפורים",
       "page": 242,
       "sub": [],
-      "pending": true
+      "guide": "https://drive.google.com/file/d/1leJJpC83eZqSDqiFH2zQ9uUQ2n_-XZRW/view",
+      "key": "history-chapter4_topic3-path-v1"
     },
     "chapter4_topic4": {
       "ch": 4,
@@ -552,7 +554,8 @@
       "title": "עלייה וקליטה בשנות החמישים והשישים",
       "page": 274,
       "sub": [],
-      "pending": true
+      "guide": "https://drive.google.com/file/d/15rDvBRXdjVv_Q85uy1dkKbEVXgUs3SAe/view",
+      "key": "history-chapter4_topic4-path-v1"
     }
   }
 }
